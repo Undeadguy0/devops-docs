@@ -13,3 +13,5 @@ Actions.
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://Undeadguy0.github.io/devops-docs/`.
+
+Контрольная ссылка: [несуществующая страница](missing-page.md).
